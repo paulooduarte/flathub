@@ -1,0 +1,63 @@
+app-id: io.github.paulooduarte.SyncDrive
+runtime: org.gnome.Platform
+runtime-version: '50'
+sdk: org.gnome.Sdk
+command: syncdrive
+
+finish-args:
+  # Talk to Google Drive and OneDrive, and receive the OAuth callback
+  # that rclone listens for on 127.0.0.1 during account authorization.
+  - --share=network
+  - --share=ipc
+  - --socket=fallback-x11
+  - --socket=wayland
+  - --device=dri
+
+cleanup:
+  - /include
+  - /lib/pkgconfig
+  - '*.la'
+  - '*.a'
+
+modules:
+  # rclone does the actual transfers. Upstream publishes reproducible,
+  # statically linked release binaries.
+  - name: rclone
+    buildsystem: simple
+    build-commands:
+      - install -Dm755 rclone -t /app/bin
+      - install -Dm644 README.txt /app/share/doc/rclone/README.txt
+    sources:
+      - type: archive
+        only-arches:
+          - x86_64
+        url: https://github.com/rclone/rclone/releases/download/v1.75.1/rclone-v1.75.1-linux-amd64.zip
+        sha256: 982b5aa772841168f8e380f139e9e787b2a105403e32b94da8676a0e1c0a13ab
+        x-checker-data:
+          type: json
+          url: https://api.github.com/repos/rclone/rclone/releases/latest
+          version-query: .tag_name | sub("^v"; "")
+          url-query: '"https://github.com/rclone/rclone/releases/download/v" + $version + "/rclone-v" + $version + "-linux-amd64.zip"'
+      - type: archive
+        only-arches:
+          - aarch64
+        url: https://github.com/rclone/rclone/releases/download/v1.75.1/rclone-v1.75.1-linux-arm64.zip
+        sha256: 03f2504174034b6d004152ed7369251c9a9ec1f7e0836eda420f5c7a5ec0dff9
+        x-checker-data:
+          type: json
+          url: https://api.github.com/repos/rclone/rclone/releases/latest
+          version-query: .tag_name | sub("^v"; "")
+          url-query: '"https://github.com/rclone/rclone/releases/download/v" + $version + "/rclone-v" + $version + "-linux-arm64.zip"'
+
+  - name: syncdrive
+    buildsystem: meson
+    sources:
+      # For local builds from this repository. Before submitting to Flathub,
+      # replace this with the tagged release of the upstream repository:
+      #
+      # - type: git
+      #   url: https://github.com/paulooduarte/SyncDrive.git
+      #   tag: v1.0.0
+      #   commit: <full commit hash of the v1.0.0 tag>
+      - type: dir
+        path: syncdrive

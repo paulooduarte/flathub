@@ -1,0 +1,71 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Copyright 2026 Paulo Duarte -->
+<component type="desktop-application">
+  <id>io.github.paulooduarte.SyncDrive</id>
+  <metadata_license>CC0-1.0</metadata_license>
+  <project_license>GPL-3.0-or-later</project_license>
+
+  <name>SyncDrive</name>
+  <summary>Sync folders between Google Drive and OneDrive</summary>
+  <developer id="io.github.paulooduarte">
+    <name translate="no">Paulo Duarte</name>
+  </developer>
+
+  <description>
+    <p>
+      SyncDrive copies and synchronizes folders directly between your Google Drive
+      and OneDrive accounts, without downloading everything to your computer first.
+    </p>
+    <p>Features:</p>
+    <ul>
+      <li>Connect your accounts securely in the web browser</li>
+      <li>Copy, mirror or two-way sync any folder</li>
+      <li>Simulate a job to preview changes before applying them</li>
+      <li>Follow progress and see detailed logs</li>
+      <li>Run all jobs automatically at a regular interval</li>
+    </ul>
+    <p>
+      SyncDrive is built on rclone. It is not affiliated with Google or Microsoft.
+    </p>
+  </description>
+
+  <launchable type="desktop-id">io.github.paulooduarte.SyncDrive.desktop</launchable>
+  <provides>
+    <binary>syncdrive</binary>
+  </provides>
+
+  <url type="homepage">https://github.com/paulooduarte/SyncDrive</url>
+  <url type="bugtracker">https://github.com/paulooduarte/SyncDrive/issues</url>
+  <url type="vcs-browser">https://github.com/paulooduarte/SyncDrive</url>
+
+  <screenshots>
+    <screenshot type="default">
+      <image>https://raw.githubusercontent.com/paulooduarte/SyncDrive/v1.0.0/data/screenshots/main.png</image>
+      <caption>Accounts and sync jobs</caption>
+    </screenshot>
+  </screenshots>
+
+  <branding>
+    <color type="primary" scheme_preference="light">#c0dcfc</color>
+    <color type="primary" scheme_preference="dark">#1a5fb4</color>
+  </branding>
+
+  <content_rating type="oars-1.1"/>
+
+  <requires>
+    <display_length compare="ge">360</display_length>
+  </requires>
+  <supports>
+    <control>keyboard</control>
+    <control>pointing</control>
+    <internet>always</internet>
+  </supports>
+
+  <releases>
+    <release version="1.0.0" date="2026-09-26">
+      <description>
+        <p>First release.</p>
+      </description>
+    </release>
+  </releases>
+</component>
