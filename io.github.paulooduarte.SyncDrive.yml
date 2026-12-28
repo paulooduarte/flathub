@@ -52,12 +52,10 @@ modules:
   - name: syncdrive
     buildsystem: meson
     sources:
-      # For local builds from this repository. Before submitting to Flathub,
-      # replace this with the tagged release of the upstream repository:
-      #
-      # - type: git
-      #   url: https://github.com/paulooduarte/SyncDrive.git
-      #   tag: v1.0.0
-      #   commit: <full commit hash of the v1.0.0 tag>
-      - type: dir
-        path: syncdrive
+      - type: git
+        url: https://github.com/paulooduarte/SyncDrive.git
+        tag: v1.0.0
+        commit: a6417f974ca3a43ca94808a7a076ff20de45737f
+        x-checker-data:
+          type: git
+          tag-pattern: ^v([\d.]+)$
