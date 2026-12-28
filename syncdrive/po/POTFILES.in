@@ -1,0 +1,4 @@
+data/io.github.paulooduarte.SyncDrive.desktop.in
+data/io.github.paulooduarte.SyncDrive.metainfo.xml.in
+src/syncdrive/main.py
+src/syncdrive/window.py

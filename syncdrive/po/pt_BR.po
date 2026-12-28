@@ -1,0 +1,409 @@
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: syncdrive\n"
+"PO-Revision-Date: 2026-09-26 12:00-0300\n"
+"Last-Translator: Paulo Duarte\n"
+"Language-Team: Brazilian Portuguese\n"
+"Language: pt_BR\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n > 1);\n"
+
+#: data/io.github.paulooduarte.SyncDrive.desktop.in:3
+#: data/io.github.paulooduarte.SyncDrive.metainfo.xml.in:8
+msgid "SyncDrive"
+msgstr "SyncDrive"
+
+#: data/io.github.paulooduarte.SyncDrive.desktop.in:4
+msgid "Keep folders in sync between Google Drive and OneDrive"
+msgstr "Mantenha pastas sincronizadas entre Google Drive e OneDrive"
+
+#: data/io.github.paulooduarte.SyncDrive.desktop.in:10
+msgid "cloud;sync;backup;google;drive;onedrive;rclone;"
+msgstr ""
+"nuvem;sincronizar;sincronização;backup;cópia;google;drive;onedrive;rclone;"
+
+#: data/io.github.paulooduarte.SyncDrive.metainfo.xml.in:9
+msgid "Sync folders between Google Drive and OneDrive"
+msgstr "Sincronize pastas entre Google Drive e OneDrive"
+
+#: data/io.github.paulooduarte.SyncDrive.metainfo.xml.in:15
+msgid ""
+"SyncDrive copies and synchronizes folders directly between your Google Drive"
+" and OneDrive accounts, without downloading everything to your computer "
+"first."
+msgstr ""
+"O SyncDrive copia e sincroniza pastas diretamente entre suas contas do "
+"Google Drive e do OneDrive, sem precisar baixar tudo para o seu computador "
+"antes."
+
+#: data/io.github.paulooduarte.SyncDrive.metainfo.xml.in:19
+msgid "Features:"
+msgstr "Recursos:"
+
+#: data/io.github.paulooduarte.SyncDrive.metainfo.xml.in:21
+msgid "Connect your accounts securely in the web browser"
+msgstr "Conecte suas contas com segurança pelo navegador"
+
+#: data/io.github.paulooduarte.SyncDrive.metainfo.xml.in:22
+msgid "Copy, mirror or two-way sync any folder"
+msgstr "Copie, espelhe ou sincronize nos dois sentidos qualquer pasta"
+
+#: data/io.github.paulooduarte.SyncDrive.metainfo.xml.in:23
+msgid "Simulate a job to preview changes before applying them"
+msgstr "Simule uma tarefa para ver as mudanças antes de aplicá-las"
+
+#: data/io.github.paulooduarte.SyncDrive.metainfo.xml.in:24
+msgid "Follow progress and see detailed logs"
+msgstr "Acompanhe o progresso e veja registros detalhados"
+
+#: data/io.github.paulooduarte.SyncDrive.metainfo.xml.in:25
+msgid "Run all jobs automatically at a regular interval"
+msgstr "Execute todas as tarefas automaticamente em intervalos regulares"
+
+#: data/io.github.paulooduarte.SyncDrive.metainfo.xml.in:27
+msgid ""
+"SyncDrive is built on rclone. It is not affiliated with Google or Microsoft."
+msgstr ""
+"O SyncDrive é construído sobre o rclone. Ele não tem vínculo com o Google "
+"nem com a Microsoft."
+
+#: data/io.github.paulooduarte.SyncDrive.metainfo.xml.in:44
+msgid "Accounts and sync jobs"
+msgstr "Contas e tarefas de sincronização"
+
+#: data/io.github.paulooduarte.SyncDrive.metainfo.xml.in:67
+msgid "First release."
+msgstr "Primeira versão."
+
+#: src/syncdrive/main.py:57
+msgid ""
+"Keep folders in sync between Google Drive and OneDrive.\n"
+"\n"
+"SyncDrive is not affiliated with Google or Microsoft."
+msgstr ""
+"Mantenha pastas sincronizadas entre Google Drive e OneDrive.\n"
+"\n"
+"O SyncDrive não tem vínculo com o Google nem com a Microsoft."
+
+#: src/syncdrive/main.py:61
+msgid "Powered by"
+msgstr "Feito com"
+
+#: src/syncdrive/window.py:16
+msgid "Copy"
+msgstr "Copiar"
+
+#: src/syncdrive/window.py:17
+msgid "Mirror"
+msgstr "Espelhar"
+
+#: src/syncdrive/window.py:18
+msgid "Two-way"
+msgstr "Nos dois sentidos"
+
+#: src/syncdrive/window.py:22
+msgid "New and changed files are copied. Nothing is deleted."
+msgstr "Arquivos novos e alterados são copiados. Nada é apagado."
+
+#: src/syncdrive/window.py:23
+msgid ""
+"The destination becomes identical to the source. Files missing from the "
+"source are deleted from the destination."
+msgstr ""
+"O destino fica idêntico à origem. Arquivos que não existem na origem são "
+"apagados do destino."
+
+#: src/syncdrive/window.py:24
+msgid "Changes on either side are applied to the other, including deletions."
+msgstr ""
+"Mudanças em qualquer lado são aplicadas ao outro, inclusive exclusões."
+
+#: src/syncdrive/window.py:60 src/syncdrive/window.py:352
+msgid "New Sync Job"
+msgstr "Nova tarefa de sincronização"
+
+#: src/syncdrive/window.py:65
+msgid "Sync All Jobs"
+msgstr "Sincronizar todas as tarefas"
+
+#: src/syncdrive/window.py:66
+msgid "About SyncDrive"
+msgstr "Sobre o SyncDrive"
+
+#: src/syncdrive/window.py:67
+msgid "Main Menu"
+msgstr "Menu principal"
+
+#: src/syncdrive/window.py:74
+msgid "rclone was not found"
+msgstr "O rclone não foi encontrado"
+
+#: src/syncdrive/window.py:74
+msgid "SyncDrive needs rclone to talk to your cloud accounts."
+msgstr "O SyncDrive precisa do rclone para acessar suas contas na nuvem."
+
+#: src/syncdrive/window.py:81
+msgid "Accounts"
+msgstr "Contas"
+
+#: src/syncdrive/window.py:82
+msgid ""
+"Authorization happens in your web browser. SyncDrive never sees your "
+"password."
+msgstr ""
+"A autorização é feita no seu navegador. O SyncDrive nunca vê sua senha."
+
+#: src/syncdrive/window.py:95
+msgid "Sync Jobs"
+msgstr "Tarefas de sincronização"
+
+#: src/syncdrive/window.py:96
+msgid "Sync All"
+msgstr "Sincronizar tudo"
+
+#: src/syncdrive/window.py:100
+msgid "No sync jobs yet"
+msgstr "Nenhuma tarefa ainda"
+
+#: src/syncdrive/window.py:101
+msgid "Connect both accounts, then add a job with the + button."
+msgstr "Conecte as duas contas e depois adicione uma tarefa com o botão +."
+
+#: src/syncdrive/window.py:107
+msgid "Automatic Sync"
+msgstr "Sincronização automática"
+
+#: src/syncdrive/window.py:109
+msgid "Sync Automatically"
+msgstr "Sincronizar automaticamente"
+
+#: src/syncdrive/window.py:110
+msgid "Run all jobs periodically while SyncDrive is open"
+msgstr ""
+"Executa todas as tarefas periodicamente enquanto o SyncDrive estiver aberto"
+
+#: src/syncdrive/window.py:116
+msgid "Interval in Minutes"
+msgstr "Intervalo em minutos"
+
+#: src/syncdrive/window.py:123
+msgid "Activity"
+msgstr "Atividade"
+
+#: src/syncdrive/window.py:124
+msgid "Stop"
+msgstr "Parar"
+
+#: src/syncdrive/window.py:130
+msgid "Idle"
+msgstr "Parado"
+
+#: src/syncdrive/window.py:151
+msgid "Details"
+msgstr "Detalhes"
+
+#: src/syncdrive/window.py:207
+msgid "Waiting for authorization in your web browser…"
+msgstr "Aguardando autorização no seu navegador…"
+
+#: src/syncdrive/window.py:208 src/syncdrive/window.py:279
+#: src/syncdrive/window.py:353 src/syncdrive/window.py:456
+msgid "Cancel"
+msgstr "Cancelar"
+
+#: src/syncdrive/window.py:210
+msgid "Connected"
+msgstr "Conectado"
+
+#: src/syncdrive/window.py:211 src/syncdrive/window.py:280
+msgid "Disconnect"
+msgstr "Desconectar"
+
+#: src/syncdrive/window.py:214
+msgid "Not connected"
+msgstr "Não conectado"
+
+#: src/syncdrive/window.py:215
+msgid "Connect"
+msgstr "Conectar"
+
+#: src/syncdrive/window.py:229
+#, python-brace-format
+msgid "Connected · {used} of {total} used"
+msgstr "Conectado · {used} de {total} usados"
+
+#: src/syncdrive/window.py:251
+#, python-brace-format
+msgid "Connecting to {name}…"
+msgstr "Conectando ao {name}…"
+
+#: src/syncdrive/window.py:258
+msgid "Browser did not open?"
+msgstr "O navegador não abriu?"
+
+#: src/syncdrive/window.py:258
+msgid "Open Link"
+msgstr "Abrir link"
+
+#: src/syncdrive/window.py:266
+#, python-brace-format
+msgid "{name} connected"
+msgstr "{name} conectado"
+
+#: src/syncdrive/window.py:268
+#, python-brace-format
+msgid "Could not connect to {name}"
+msgstr "Não foi possível conectar ao {name}"
+
+#: src/syncdrive/window.py:276
+#, python-brace-format
+msgid "Disconnect {name}?"
+msgstr "Desconectar {name}?"
+
+#: src/syncdrive/window.py:277
+msgid ""
+"Sync jobs that use this account will stop working until you connect it "
+"again. Your files are not touched."
+msgstr ""
+"As tarefas que usam esta conta vão parar de funcionar até você conectá-la de"
+" novo. Seus arquivos não são alterados."
+
+#: src/syncdrive/window.py:315
+#, python-brace-format
+msgid "Last run: {when} ({result})"
+msgstr "Última execução: {when} ({result})"
+
+#: src/syncdrive/window.py:318
+msgid "Sync Now"
+msgstr "Sincronizar agora"
+
+#: src/syncdrive/window.py:326
+msgid "Simulate"
+msgstr "Simular"
+
+#: src/syncdrive/window.py:327
+msgid "Edit"
+msgstr "Editar"
+
+#: src/syncdrive/window.py:328 src/syncdrive/window.py:457
+msgid "Delete"
+msgstr "Excluir"
+
+#: src/syncdrive/window.py:333
+msgid "More"
+msgstr "Mais"
+
+#: src/syncdrive/window.py:352
+msgid "Edit Sync Job"
+msgstr "Editar tarefa de sincronização"
+
+#: src/syncdrive/window.py:354
+msgid "Save"
+msgstr "Salvar"
+
+#: src/syncdrive/window.py:362
+msgid "Name"
+msgstr "Nome"
+
+#: src/syncdrive/window.py:370
+msgid "From"
+msgstr "De"
+
+#: src/syncdrive/window.py:371 src/syncdrive/window.py:373
+msgid "Folder (empty for everything)"
+msgstr "Pasta (vazio para tudo)"
+
+#: src/syncdrive/window.py:372
+msgid "To"
+msgstr "Para"
+
+#: src/syncdrive/window.py:386
+msgid "Mode"
+msgstr "Modo"
+
+#: src/syncdrive/window.py:426
+msgid "Give the job a name."
+msgstr "Dê um nome à tarefa."
+
+#: src/syncdrive/window.py:427
+msgid "Choose an account."
+msgstr "Escolha uma conta."
+
+#: src/syncdrive/window.py:428
+msgid "Source and destination are the same folder."
+msgstr "Origem e destino são a mesma pasta."
+
+#: src/syncdrive/window.py:429
+msgid "Source and destination must not be inside each other."
+msgstr "Origem e destino não podem estar um dentro do outro."
+
+#: src/syncdrive/window.py:453
+#, python-brace-format
+msgid "Delete “{name}”?"
+msgstr "Excluir “{name}”?"
+
+#: src/syncdrive/window.py:454
+msgid "Only the job is removed. Files in your accounts are not touched."
+msgstr ""
+"Só a tarefa é removida. Os arquivos nas suas contas não são alterados."
+
+#: src/syncdrive/window.py:477
+msgid "Connect both accounts first."
+msgstr "Conecte as duas contas primeiro."
+
+#: src/syncdrive/window.py:503
+#, python-brace-format
+msgid "Simulating “{name}”…"
+msgstr "Simulando “{name}”…"
+
+#: src/syncdrive/window.py:503
+#, python-brace-format
+msgid "Syncing “{name}”…"
+msgstr "Sincronizando “{name}”…"
+
+#: src/syncdrive/window.py:505
+msgid "Preparing…"
+msgstr "Preparando…"
+
+#: src/syncdrive/window.py:531
+#, python-brace-format
+msgid "{done} of {total} · {files} of {total_files} files · {speed}/s"
+msgstr "{done} de {total} · {files} de {total_files} arquivos · {speed}/s"
+
+#: src/syncdrive/window.py:540
+#, python-brace-format
+msgid "{eta} left"
+msgstr "faltam {eta}"
+
+#: src/syncdrive/window.py:554
+msgid "stopped"
+msgstr "interrompida"
+
+#: src/syncdrive/window.py:556
+msgid "simulated"
+msgstr "simulada"
+
+#: src/syncdrive/window.py:556
+msgid "done"
+msgstr "concluída"
+
+#: src/syncdrive/window.py:558
+msgid "needs a full resync"
+msgstr "precisa de ressincronização completa"
+
+#: src/syncdrive/window.py:560
+msgid "failed"
+msgstr "falhou"
+
+#: src/syncdrive/window.py:571
+#, python-brace-format
+msgid "“{name}” {result}. See Details."
+msgstr "“{name}” {result}. Veja os detalhes."
+
+#: src/syncdrive/window.py:572
+#, python-brace-format
+msgid "Finished: {result}"
+msgstr "Terminou: {result}"

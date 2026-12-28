@@ -1,0 +1,10 @@
+[Desktop Entry]
+Name=SyncDrive
+Comment=Keep folders in sync between Google Drive and OneDrive
+Exec=syncdrive
+Icon=io.github.paulooduarte.SyncDrive
+Terminal=false
+Type=Application
+Categories=Network;FileTransfer;
+Keywords=cloud;sync;backup;google;drive;onedrive;rclone;
+StartupNotify=true
