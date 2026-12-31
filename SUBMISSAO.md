@@ -24,7 +24,7 @@ que são marcas registradas, e o Flathub rejeita apps com isso.
 
    ```sh
    flatpak remote-add --user --if-not-exists flathub https://dl.flathub.org/repo/flathub.flatpakrepo
-   flatpak install --user flathub org.gnome.Sdk//50 org.gnome.Platform//50 org.flatpak.Builder
+   flatpak install --user flathub org.gnome.Sdk//51 org.gnome.Platform//51 org.flatpak.Builder
    flatpak run org.flatpak.Builder --user --install --force-clean build-dir io.github.paulooduarte.SyncDrive.yml
    flatpak run io.github.paulooduarte.SyncDrive
    ```
